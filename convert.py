@@ -31,7 +31,11 @@ FUEL = {"ibrido": "HYBRID", "diesel": "DIESEL", "benzina": "PETROL",
         "gpl": "OTHER", "metano": "OTHER", "elettrico": "ELECTRIC"}
 FUEL_LABEL = {"ibrido": "Ibrida", "diesel": "Diesel", "benzina": "Benzina",
               "gpl": "Benzina/GPL", "elettrico": "Elettrica"}
-PHEV_RE = re.compile(r"\b(phev|plug-?in|4xe|e-hybrid|hybrid\s*plug)\b", re.I)
+# Plug-in: "e-hybrid" NON è qui, perché per Stellantis (Avenger, 600, 208...) indica una mild hybrid.
+# "ehybrid" (VW) e "TFSI e" (Audi) invece sono plug-in.
+PHEV_RE = re.compile(r"\b(phev|plug-?in|4xe|ehybrid|hybrid\s*plug|tfsi\s*e)\b", re.I)
+# Mild hybrid: hanno la precedenza su PHEV_RE (es. "Avenger 1.2 e-hybrid mhev 4xe" è mild)
+MHEV_RE = re.compile(r"\b(mhev|mild)\b", re.I)
 GEAR = {"manuale": "MANUAL", "automatico": "AUTOMATIC"}
 DRIVE = {"FRONT": "FWD", "RWD": "RWD", "PERMANENT_4WD": "AWD"}
 TYPE_LABEL = {"NEW": "Nuova", "USED": "Usata", "KM0": "KM 0"}
@@ -58,7 +62,8 @@ def nice(s):
 
 def fuel_of(car):
     raw = t(car, "fuelType").lower()
-    if raw == "ibrido" and PHEV_RE.search(t(car, "version")):
+    version = t(car, "version")
+    if raw == "ibrido" and PHEV_RE.search(version) and not MHEV_RE.search(version):
         return "PLUGIN_HYBRID", "Ibrida plug-in"
     return FUEL.get(raw, "OTHER"), FUEL_LABEL.get(raw, raw.capitalize())
 
