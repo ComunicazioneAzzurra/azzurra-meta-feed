@@ -1051,8 +1051,8 @@
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2115707"
  },
- "https://azzurrastore.it/automobile/fiat-500-1-0-hybrid-torino-2/": {
-  "checked": "2026-12-03T00:25:49.601059+00:00",
+ "https://azzurrastore.it/automobile/fiat-500-1-0-hybrid-torino/": {
+  "checked": "2026-12-06T10:19:23.417251+00:00",
   "stock": "4033086"
  },
  "https://azzurrastore.it/automobile/fiat-500-1-2-dolcevita-easypower-gpl-69cv/": {
@@ -1527,9 +1527,9 @@
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2126890"
  },
- "https://azzurrastore.it/automobile/fiat-500x-dolcevita-1-5-t4-hybrid-cross-130cv-dct-3/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
-  "stock": "2106165"
+ "https://azzurrastore.it/automobile/fiat-500x-dolcevita-1-5-t4-hybrid-cross-130cv-dct/": {
+  "checked": "2026-12-06T10:19:23.417251+00:00",
+  "stock": "2126890"
  },
  "https://azzurrastore.it/automobile/fiat-500x-dolcevita-1-5-t4-hybrid-red-130cv-dct/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
@@ -2175,6 +2175,10 @@
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2123591"
  },
+ "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-14/": {
+  "checked": "2026-12-06T10:19:23.417251+00:00",
+  "stock": "2123593"
+ },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-15/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2123593"
@@ -2206,10 +2210,6 @@
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-21/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2123587"
- },
- "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-22/": {
-  "checked": "2026-12-03T00:25:49.601059+00:00",
-  "stock": "2122501"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-3/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
@@ -2535,6 +2535,10 @@
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "4033643"
  },
+ "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-43/": {
+  "checked": "2026-12-06T10:19:23.417251+00:00",
+  "stock": "4033806"
+ },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-44/": {
   "checked": "2026-12-04T03:08:52.047744+00:00",
   "stock": "4033806"
@@ -2554,10 +2558,6 @@
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-48/": {
   "checked": "2026-12-04T03:08:52.047744+00:00",
   "stock": "4033811"
- },
- "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-49/": {
-  "checked": "2026-12-04T03:08:52.047744+00:00",
-  "stock": "4033911"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-5/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
@@ -5155,10 +5155,6 @@
   "checked": "2026-12-05T10:39:50.041482+00:00",
   "stock": "2127522"
  },
- "https://azzurrastore.it/automobile/jeep-renegade-1-0-t3-longitude-2wd-37/": {
-  "checked": "2026-12-05T10:39:50.041482+00:00",
-  "stock": "2128534"
- },
  "https://azzurrastore.it/automobile/jeep-renegade-1-0-t3-longitude-2wd-4/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2105191"
@@ -5182,6 +5178,10 @@
  "https://azzurrastore.it/automobile/jeep-renegade-1-0-t3-longitude-2wd-9/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2104702"
+ },
+ "https://azzurrastore.it/automobile/jeep-renegade-1-0-t3-longitude-2wd/": {
+  "checked": "2026-12-06T10:19:23.417251+00:00",
+  "stock": "2104701"
  },
  "https://azzurrastore.it/automobile/jeep-renegade-1-3-t4-limited-2wd-150cv-ddct/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
