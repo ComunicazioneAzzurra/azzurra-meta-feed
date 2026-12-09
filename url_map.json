@@ -416,7 +416,7 @@
   "stock": "9023333"
  },
  "https://azzurrastore.it/automobile/audi-q3-sportback-2-0-tdi-s-line-edition-150cv-s-tronic-4/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "9023533"
  },
  "https://azzurrastore.it/automobile/audi-q3-sportback-2-0-tdi-s-line-edition-150cv-s-tronic/": {
@@ -432,11 +432,11 @@
   "stock": "1317291"
  },
  "https://azzurrastore.it/automobile/audi-q5-sportback-2-0-tdi-mhev-s-line-edition-quattro-204cv-s-tronic-3/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "9022828"
  },
  "https://azzurrastore.it/automobile/audi-q5-sportback-2-0-tdi-mhev-s-line-edition-quattro-204cv-s-tronic/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "9022827"
  },
  "https://azzurrastore.it/automobile/audi-q5-sportback-40-2-0-tdi-mhev-12v-identity-black-quattro-s-tronic-2/": {
@@ -600,7 +600,7 @@
   "stock": "2119079"
  },
  "https://azzurrastore.it/automobile/citroen-c4-1-2-puretech-plus-ss-130cv-eat8/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2119068"
  },
  "https://azzurrastore.it/automobile/citroen-c4-1-2-puretech-plus-ss-130cv/": {
@@ -744,7 +744,7 @@
   "stock": "5586500"
  },
  "https://azzurrastore.it/automobile/dacia-duster-1-0-tce-prestige-up-gpl-4x2-100cv/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "5575620"
  },
  "https://azzurrastore.it/automobile/dacia-duster-1-0-tce-sl-extreme-gpl-4x2-100cv/": {
@@ -1300,7 +1300,7 @@
   "stock": "5510528"
  },
  "https://azzurrastore.it/automobile/fiat-500x-1-0-t3-sport-120cv-15/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2114411"
  },
  "https://azzurrastore.it/automobile/fiat-500x-1-0-t3-sport-120cv-16/": {
@@ -1484,7 +1484,7 @@
   "stock": "2126337"
  },
  "https://azzurrastore.it/automobile/fiat-500x-1-6-mjt-lounge-4x2-120cv-my17/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "9023202"
  },
  "https://azzurrastore.it/automobile/fiat-500x-1-6-mjt-lounge-4x2-120cv/": {
@@ -1564,7 +1564,7 @@
   "stock": "2123121"
  },
  "https://azzurrastore.it/automobile/fiat-600-1-2-hybrid-icon-145cv-auto-6/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "4033704"
  },
  "https://azzurrastore.it/automobile/fiat-600-1-2-hybrid-icon-145cv-auto/": {
@@ -1671,10 +1671,6 @@
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2127483"
  },
- "https://azzurrastore.it/automobile/fiat-doblo-doblo-van-m-1-5-diesel-100cv-10/": {
-  "checked": "2026-12-03T00:25:49.601059+00:00",
-  "stock": "9023330"
- },
  "https://azzurrastore.it/automobile/fiat-doblo-doblo-van-m-1-5-diesel-100cv-2/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "9023077"
@@ -1702,6 +1698,10 @@
  "https://azzurrastore.it/automobile/fiat-doblo-doblo-van-m-1-5-diesel-100cv-8/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "9023327"
+ },
+ "https://azzurrastore.it/automobile/fiat-doblo-doblo-van-m-1-5-diesel-100cv-9/": {
+  "checked": "2026-12-09T14:48:42.453315+00:00",
+  "stock": "9023330"
  },
  "https://azzurrastore.it/automobile/fiat-doblo-doblo-van-m-1-5-diesel-100cv/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
@@ -2004,8 +2004,8 @@
   "stock": "2109138"
  },
  "https://azzurrastore.it/automobile/fiat-panda-panda-0-9-t-air-t-cross-4x4-ss-85cv-5p-ti-13/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
-  "stock": "2109146"
+  "checked": "2026-12-09T14:48:42.453315+00:00",
+  "stock": "2109837"
  },
  "https://azzurrastore.it/automobile/fiat-panda-panda-0-9-t-air-t-cross-4x4-ss-85cv-5p-ti-14/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
@@ -2204,7 +2204,7 @@
   "stock": "2123599"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-2/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2122486"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-20/": {
@@ -2224,7 +2224,7 @@
   "stock": "2122592"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-5/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2122604"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-6/": {
@@ -2232,7 +2232,7 @@
   "stock": "2122601"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-7/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2122595"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-icon-ss-70cv-5p-ti-8/": {
@@ -2274,10 +2274,6 @@
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-ss-70cv-11/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2119529"
- },
- "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-ss-70cv-12/": {
-  "checked": "2026-12-03T00:25:49.601059+00:00",
-  "stock": "2119531"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-ss-70cv-2/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
@@ -2348,8 +2344,8 @@
   "stock": "2122491"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-ss-70cv-5p-ti-22/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
-  "stock": "2120490"
+  "checked": "2026-12-09T14:48:42.453315+00:00",
+  "stock": "2120481"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-ss-70cv-5p-ti-3/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
@@ -2383,6 +2379,10 @@
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2119522"
  },
+ "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-ss-70cv-6/": {
+  "checked": "2026-12-09T14:48:42.453315+00:00",
+  "stock": "2120051"
+ },
  "https://azzurrastore.it/automobile/fiat-pandina-1-0-firefly-hybrid-ss-70cv-7/": {
   "checked": "2026-12-05T10:39:50.041482+00:00",
   "stock": "2120051"
@@ -2404,7 +2404,7 @@
   "stock": "4033331"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-11/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "4033332"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-12/": {
@@ -2432,7 +2432,7 @@
   "stock": "4033409"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-18/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "4033411"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-19/": {
@@ -2492,7 +2492,7 @@
   "stock": "4033569"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-31/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "4033571"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-32/": {
@@ -2568,7 +2568,7 @@
   "stock": "4033321"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-7/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "4033328"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-8/": {
@@ -2756,7 +2756,7 @@
   "stock": "9023154"
  },
  "https://azzurrastore.it/automobile/fiat-topolino-2026-topolino/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2127803"
  },
  "https://azzurrastore.it/automobile/fiat-topolino-6kw-dolcevi-topolino-6kw-dolcevi/": {
@@ -2952,7 +2952,7 @@
   "stock": "1316959"
  },
  "https://azzurrastore.it/automobile/ford-ecosport-1-5-ecoblue-plus-ss-100cv-my19-4/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "1320984"
  },
  "https://azzurrastore.it/automobile/ford-ecosport-1-5-ecoblue-plus-ss-100cv-my19/": {
@@ -3900,7 +3900,7 @@
   "stock": "2128555"
  },
  "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-34/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "1319358"
  },
  "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-35/": {
@@ -4148,7 +4148,7 @@
   "stock": "9022429"
  },
  "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-altitude-fwd-100cv-9/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2121516"
  },
  "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-altitude-fwd-100cv/": {
@@ -4164,7 +4164,7 @@
   "stock": "2125563"
  },
  "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-overland-4xe-145cv-edct6-2/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2127471"
  },
  "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-overland-4xe-145cv-edct6/": {
@@ -4220,12 +4220,8 @@
   "stock": "2127485"
  },
  "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-summit-fwd-110cv-edct6-21/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2127490"
- },
- "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-summit-fwd-110cv-edct6-22/": {
-  "checked": "2026-12-05T10:39:50.041482+00:00",
-  "stock": "1304781"
  },
  "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-summit-fwd-110cv-edct6-3/": {
   "checked": "2026-12-08T13:11:27.625106+00:00",
@@ -4255,6 +4251,10 @@
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "9022907"
  },
+ "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-summit-fwd-110cv-edct6/": {
+  "checked": "2026-12-09T14:48:42.453315+00:00",
+  "stock": "1304781"
+ },
  "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-the-north-face-4xe-145cv-edct6-2/": {
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "4033088"
@@ -4280,7 +4280,7 @@
   "stock": "2127810"
  },
  "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-upland-4xe-145cv-edct6/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "4033093"
  },
  "https://azzurrastore.it/automobile/jeep-avenger-1-2-turbo-longitude-fwd-100cv-2/": {
@@ -4451,8 +4451,8 @@
   "checked": "2026-12-03T00:25:49.601059+00:00",
   "stock": "2093229"
  },
- "https://azzurrastore.it/automobile/jeep-compass-1-3-turbo-t4-phev-limited-4xe-auto-3/": {
-  "checked": "2026-12-08T13:11:27.625106+00:00",
+ "https://azzurrastore.it/automobile/jeep-compass-1-3-turbo-t4-phev-limited-4xe-auto-2/": {
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2118330"
  },
  "https://azzurrastore.it/automobile/jeep-compass-1-3-turbo-t4-phev-limited-4xe-auto/": {
@@ -4904,7 +4904,7 @@
   "stock": "4030307"
  },
  "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-night-eagle-2wd-130cv-8/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "4030311"
  },
  "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-night-eagle-2wd-130cv-9/": {
@@ -5344,7 +5344,7 @@
   "stock": "2103934"
  },
  "https://azzurrastore.it/automobile/jeep-renegade-1-5-turbo-t4-mhev-limited-2wd-130cv-dct/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "1245097"
  },
  "https://azzurrastore.it/automobile/jeep-renegade-1-5-turbo-t4-mhev-s-2wd-130cv-dct/": {
@@ -5352,7 +5352,7 @@
   "stock": "1245099"
  },
  "https://azzurrastore.it/automobile/jeep-renegade-1-5-turbo-t4-mhev-summit-2wd-dct/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "2127805"
  },
  "https://azzurrastore.it/automobile/jeep-renegade-1-5-turbo-t4-mhev-upland-2wd-130cv-dct/": {
@@ -6420,7 +6420,7 @@
   "stock": "1314003"
  },
  "https://azzurrastore.it/automobile/renault-clio-1-0-tce-evolution-gpl-100cv/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "5577506"
  },
  "https://azzurrastore.it/automobile/renault-clio-1-0-tce-intens-gpl-100cv-my21/": {
@@ -6520,7 +6520,7 @@
   "stock": "2112977"
  },
  "https://azzurrastore.it/automobile/renault-clio-5p-1-6-rs-trophy-220cv-edc/": {
-  "checked": "2026-12-01T19:12:41.282368+00:00",
+  "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "1262545"
  },
  "https://azzurrastore.it/automobile/renault-clio-van-1-5-dci-75cv-ss-e6/": {
