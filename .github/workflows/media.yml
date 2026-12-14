@@ -1,0 +1,150 @@
+name: Creatività Meta
+
+# Parte da solo dopo il feed notturno (o a mano dal pulsante "Run workflow").
+# 1. plan:    quante auto sono nuove o cambiate (impronta) → in quanti blocchi dividere il lavoro
+# 2. render:  blocchi in parallelo: scontorno, immagini, video delle capofila, caricamento su Cloudflare R2
+# 3. publish: unisce i risultati, aggiorna il feed con creatività e segnale capofila, pulisce R2
+on:
+  workflow_run:
+    workflows: ["Feed Meta Azzurra Store"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Numero massimo di auto da elaborare (vuoto = tutte)"
+        required: false
+        default: ""
+      max_shards:
+        description: "Macchine in parallelo (max 20)"
+        required: false
+        default: "20"
+
+concurrency:
+  group: media
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  R2_BUCKET: azzurra-meta-media
+  R2_PUBLIC_URL: https://pub-789963d65187478cb66a4abf4a1d5786.r2.dev
+  PYTHON_VERSION: "3.14"
+
+jobs:
+  plan:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    outputs:
+      todo: ${{ steps.plan.outputs.todo }}
+      n: ${{ steps.plan.outputs.n }}
+      shards: ${{ steps.plan.outputs.shards }}
+      per_shard_limit: ${{ steps.plan.outputs.per_shard_limit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - id: plan
+        run: |
+          LIMIT="${{ github.event.inputs.limit }}"
+          MAX="${{ github.event.inputs.max_shards || '20' }}"
+          ARGS="--max-shards $MAX"
+          [ -n "$LIMIT" ] && ARGS="$ARGS --limit $LIMIT --per-shard 10"
+          OUT=$(python media/scripts/plan.py media-state/feed_raw.csv media-state/clusters.json media-state/manifest.json $ARGS)
+          echo "$OUT"
+          echo "todo=$(echo "$OUT" | python -c 'import sys,json;print(json.load(sys.stdin)["todo"])')" >> "$GITHUB_OUTPUT"
+          N=$(echo "$OUT" | python -c 'import sys,json;print(json.load(sys.stdin)["n"])')
+          echo "n=$N" >> "$GITHUB_OUTPUT"
+          echo "shards=$(echo "$OUT" | python -c 'import sys,json;print(json.dumps(json.load(sys.stdin)["shards"]))')" >> "$GITHUB_OUTPUT"
+          if [ -n "$LIMIT" ] && [ "$N" -gt 0 ]; then echo "per_shard_limit=$(( (LIMIT + N - 1) / N ))" >> "$GITHUB_OUTPUT"; fi
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.todo != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: media/requirements.txt
+      - name: Modello di scontorno (cache)
+        uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: u2net-isnet-general-use
+      - name: Installa
+        run: |
+          pip install -r media/requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Crea le creatività (blocco ${{ matrix.shard }} di ${{ needs.plan.outputs.n }})
+        run: |
+          LIMIT="${{ needs.plan.outputs.per_shard_limit }}"
+          python media/scripts/media_engine.py media-state/feed_raw.csv media-state/clusters.json \
+            --manifest media-state/manifest.json --work work --out out \
+            --shard ${{ matrix.shard }}/${{ needs.plan.outputs.n }} ${LIMIT:+--limit $LIMIT}
+      - name: Carica su R2
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: python media/scripts/r2.py upload out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.shard }}
+          path: |
+            out/manifest.part.json
+            out/errors.json
+          retention-days: 7
+
+  publish:
+    needs: [plan, render]
+    # pubblica anche se qualche blocco è fallito: le auto di quel blocco restano com'erano
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.todo != '0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: parts
+      - name: Aggiorna manifest e feed
+        env:
+          MEDIA_LIVE: ${{ vars.MEDIA_LIVE }}
+        run: |
+          python media/scripts/merge.py media-state/feed_raw.csv media-state/manifest.json parts
+          bash media/apply.sh
+      - name: Pubblica
+        run: |
+          git config user.name "meta-feed-bot"
+          git config user.email "meta-feed-bot@users.noreply.github.com"
+          git add -A media-state docs
+          git diff --cached --quiet && exit 0
+          git commit -m "Creatività $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
+      - name: Pulizia R2 (file di auto vendute o versioni superate da più di 3 giorni)
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          pip install boto3
+          python media/scripts/r2.py cleanup media-state/manifest.json --days 3

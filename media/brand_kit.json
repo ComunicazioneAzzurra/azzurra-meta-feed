@@ -1,0 +1,23 @@
+{
+  "brand": "Azzurra Store",
+  "site": "azzurrastore.it",
+  "logo": "assets/azzurra_store.svg",
+  "colors": {
+    "navy": "#002c58",
+    "azzurro": "#009fe3",
+    "rosso": "#e42313",
+    "bianco": "#ffffff",
+    "grigio_chiaro": "#eef3f8"
+  },
+  "fonts": {
+    "titoli": "Montserrat",
+    "testo": "Inter"
+  },
+  "formats": {
+    "1x1": [1080, 1080],
+    "4x5": [1080, 1350],
+    "9x16": [1080, 1920]
+  },
+  "styles": ["studio", "premium", "promo"],
+  "footer": "Scopri l'auto su azzurrastore.it"
+}

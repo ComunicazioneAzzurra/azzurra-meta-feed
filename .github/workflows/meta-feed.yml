@@ -1,9 +1,8 @@
 name: Feed Meta Azzurra Store
 
 on:
-  schedule:
-    # Ogni notte alle 02:15 UTC (04:15 ora italiana): DealerK rigenera il feed verso le 02:35 italiane
-    - cron: "15 2 * * *"
+  # L'avvio notturno arriva da un Worker Cloudflare (meta-feed-trigger) alle 02:15 UTC: il cron di GitHub
+  # partiva con ore di ritardo. DealerK rigenera il feed verso le 02:35 italiane.
   workflow_dispatch: {}   # pulsante "Run workflow" per lanciarlo a mano
 
 permissions:
@@ -41,6 +40,18 @@ jobs:
       - name: "Azzurra Store: converti nel formato Meta"
         run: python convert.py azzurrastore feed_dealerk.xml
 
+      # Gruppi di gemelle KM0 + creatività già pronte (manifest) dentro il feed. Le creatività nuove le
+      # crea poi il workflow "Creatività Meta". Se questo passo fallisce il feed esce lo stesso, senza creatività.
+      - name: "Azzurra Store: capofila e creatività nel feed"
+        continue-on-error: true
+        env:
+          MEDIA_LIVE: ${{ vars.MEDIA_LIVE }}
+        run: |
+          mkdir -p media-state
+          cp docs/meta_vehicles.csv media-state/feed_raw.csv
+          python media/scripts/clusters.py media-state/feed_raw.csv media-state/clusters.json --out media-state
+          bash media/apply.sh
+
       # --- Broker Automobili ----------------------------------------------
       # continue-on-error: se Broker fallisce, Azzurra Store viene pubblicato lo stesso
       - name: "Broker: mappa N. Stock -> URL"
@@ -58,6 +69,6 @@ jobs:
         run: |
           git config user.name "meta-feed-bot"
           git config user.email "meta-feed-bot@users.noreply.github.com"
-          git add -A docs url_map*.json
+          git add -A docs url_map*.json media-state
           git diff --cached --quiet || git commit -m "Aggiornamento feed $(date -u +%F)"
           git push
