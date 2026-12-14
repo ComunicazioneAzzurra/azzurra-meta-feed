@@ -10,7 +10,7 @@ import json
 import math
 from pathlib import Path
 
-TEMPLATE_VERSION = "v2.2"          # cambiarla quando cambia la grafica → si rifà tutto
+TEMPLATE_VERSION = "v2.3"          # cambiarla quando cambia la grafica → si rifà tutto
 STYLE = {"KM 0": "promo", "Usata": "premium"}
 MAX_PHOTOS_VIDEO = 10
 

@@ -273,7 +273,9 @@ def encode(html, W, H, dst, browser):
     tmp.write_text(html, encoding="utf-8")
     ff = subprocess.Popen([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error",
                            "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
+                           "-vf", "scale=in_range=pc:out_range=tv,format=yuv420p",
                            "-c:v", "libx264", "-preset", "medium", "-crf", str(CRF), "-pix_fmt", "yuv420p",
+                           "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                            "-movflags", "+faststart", str(dst)], stdin=subprocess.PIPE)
     page = browser.new_page(viewport={"width": W, "height": H})
     try:
