@@ -1,1 +1,72 @@
-[]
+[
+ {
+  "vehicle_id": "2106885",
+  "group": "k-4e0c4059c2",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1269688",
+  "group": "u-1269688",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2109518",
+  "group": "u-2109518",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1270127",
+  "group": "u-1270127",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2111226",
+  "group": "k-d2c9fecfbf",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1269847",
+  "group": "u-1269847",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1269125",
+  "group": "u-1269125",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1270535",
+  "group": "u-1270535",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2109321",
+  "group": "k-12f6afcaba",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1267837",
+  "group": "u-1267837",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1269048",
+  "group": "u-1269048",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2111227",
+  "group": "k-29139b9047",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2112797",
+  "group": "k-681f7872ac",
+  "reason": "cambio capofila"
+ },
+ {
+  "vehicle_id": "2127741",
+  "group": "u-2127741",
+  "reason": "nuova auto"
+ }
+]
