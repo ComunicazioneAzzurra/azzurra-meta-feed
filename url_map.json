@@ -87,10 +87,6 @@
   "checked": "2026-12-15T02:15:33.235257+00:00",
   "stock": "2075145"
  },
- "https://azzurrastore.it/automobile/alfa-romeo-stelvio-2-2-t-ti-q4-210cv-auto-2/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2112390"
- },
  "https://azzurrastore.it/automobile/alfa-romeo-stelvio-2-2-t-ti-q4-210cv-auto-3/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2119701"
@@ -447,6 +443,10 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2121274"
  },
+ "https://azzurrastore.it/automobile/bmw-serie-1-118d-msport-auto-2/": {
+  "checked": "2026-12-16T02:15:41.334071+00:00",
+  "stock": "1246092"
+ },
  "https://azzurrastore.it/automobile/bmw-serie-1-118i-business-advantage-136cv-auto/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1248372"
@@ -474,10 +474,6 @@
  "https://azzurrastore.it/automobile/citroen-c1-5p-1-0-vti-feel-ss-72cv/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "9022310"
- },
- "https://azzurrastore.it/automobile/citroen-c3-1-2-puretech-feel-gpl-82cv-neopatentati/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "5510666"
  },
  "https://azzurrastore.it/automobile/citroen-c3-1-2-puretech-feel-ss-110cv-eat6-my18/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -847,10 +843,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1318703"
  },
- "https://azzurrastore.it/automobile/dr-automobiles-dr-4-0-1-5-gpl-114cv-2/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1275368"
- },
  "https://azzurrastore.it/automobile/dr-automobiles-dr-4-0-1-5-gpl-114cv-3/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2125889"
@@ -874,10 +866,6 @@
  "https://azzurrastore.it/automobile/dr-automobiles-dr-5-dr-5-0-1-5-turbo-gpl-149cv-cvt-4/": {
   "checked": "2026-12-12T16:52:48.534156+00:00",
   "stock": "2127649"
- },
- "https://azzurrastore.it/automobile/dr-automobiles-dr-5-dr-5-0-1-5-turbo-gpl-149cv-cvt/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "5510782"
  },
  "https://azzurrastore.it/automobile/dr-automobiles-dr-5-dr-5-0-1-5-unica-116cv/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -931,14 +919,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2123147"
  },
- "https://azzurrastore.it/automobile/evo-evo-4-2-0-turbo-diesel-136cv-2/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2126907"
- },
- "https://azzurrastore.it/automobile/evo-evo-4-2-0-turbo-diesel-136cv-3/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2126905"
- },
  "https://azzurrastore.it/automobile/evo-evo-4-2-0-turbo-diesel-136cv-4/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2126906"
@@ -958,10 +938,6 @@
  "https://azzurrastore.it/automobile/evo-evo-4-2-0-turbo-diesel-136cv-8/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "9022660"
- },
- "https://azzurrastore.it/automobile/evo-evo-4-2-0-turbo-diesel-136cv/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2126910"
  },
  "https://azzurrastore.it/automobile/evo-evo-5-1-5-turbo-gpl-120cv/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -1231,6 +1207,10 @@
   "checked": "2026-12-12T16:52:48.534156+00:00",
   "stock": "1318631"
  },
+ "https://azzurrastore.it/automobile/fiat-500l-1-4-connect-ss-95cv-2/": {
+  "checked": "2026-12-16T02:15:41.334071+00:00",
+  "stock": "5507224"
+ },
  "https://azzurrastore.it/automobile/fiat-500l-1-4-connect-ss-95cv/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2094030"
@@ -1282,10 +1262,6 @@
  "https://azzurrastore.it/automobile/fiat-500x-1-0-t3-sport-120cv-13/": {
   "checked": "2026-12-15T16:59:09.337296+00:00",
   "stock": "2106888"
- },
- "https://azzurrastore.it/automobile/fiat-500x-1-0-t3-sport-120cv-14/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "5510528"
  },
  "https://azzurrastore.it/automobile/fiat-500x-1-0-t3-sport-120cv-15/": {
   "checked": "2026-12-09T14:48:42.453315+00:00",
@@ -1367,10 +1343,6 @@
   "checked": "2026-12-15T02:15:33.235257+00:00",
   "stock": "1269048"
  },
- "https://azzurrastore.it/automobile/fiat-500x-1-5-t4-hybrid-130cv-dct-10/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "2107389"
- },
  "https://azzurrastore.it/automobile/fiat-500x-1-5-t4-hybrid-130cv-dct-11/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2107385"
@@ -1423,10 +1395,6 @@
   "checked": "2026-12-15T16:59:09.337296+00:00",
   "stock": "2107381"
  },
- "https://azzurrastore.it/automobile/fiat-500x-1-5-t4-hybrid-130cv-dct-9/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "2107386"
- },
  "https://azzurrastore.it/automobile/fiat-500x-1-5-t4-hybrid-130cv-dct/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2102114"
@@ -1462,10 +1430,6 @@
  "https://azzurrastore.it/automobile/fiat-500x-1-6-mjt-connect-130cv/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2103876"
- },
- "https://azzurrastore.it/automobile/fiat-500x-1-6-mjt-cross-4x2-120cv/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2112879"
  },
  "https://azzurrastore.it/automobile/fiat-500x-1-6-mjt-lounge-4x2-120cv-2/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -1762,10 +1726,6 @@
  "https://azzurrastore.it/automobile/fiat-ducato-maxi-35-mh1-2-2-mjt3-140cv-carro-serie-9-5/": {
   "checked": "2026-12-15T02:15:33.235257+00:00",
   "stock": "2111271"
- },
- "https://azzurrastore.it/automobile/fiat-ducato-maxi-35-mh1-2-2-mjt3-140cv-carro-serie-9-6/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2113281"
  },
  "https://azzurrastore.it/automobile/fiat-ducato-maxi-35-mh1-2-2-mjt3-140cv-carro-serie-9-7/": {
   "checked": "2026-12-12T16:52:48.534156+00:00",
@@ -2583,10 +2543,6 @@
   "checked": "2026-12-12T16:52:48.534156+00:00",
   "stock": "9023354"
  },
- "https://azzurrastore.it/automobile/fiat-punto-5p-1-4-easypower-street-gpl-e6/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "1269514"
- },
  "https://azzurrastore.it/automobile/fiat-scudo-ice-1-5-bluehdi-120cv-l1h1-business/": {
   "checked": "2026-12-12T16:52:48.534156+00:00",
   "stock": "1315547"
@@ -3031,10 +2987,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1268584"
  },
- "https://azzurrastore.it/automobile/ford-fiesta-5p-1-0-ecoboost-hybrid-titanium-ss-125cv-my20-75-3/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1269881"
- },
  "https://azzurrastore.it/automobile/ford-fiesta-5p-1-0-ecoboost-hybrid-titanium-ss-125cv-my20-75-4/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1262172"
@@ -3090,10 +3042,6 @@
  "https://azzurrastore.it/automobile/ford-fiesta-5p-1-5-ecoblue-connect-ss-85cv-my20-75-2/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1297881"
- },
- "https://azzurrastore.it/automobile/ford-fiesta-5p-1-5-ecoblue-connect-ss-85cv-my20-75/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1272444"
  },
  "https://azzurrastore.it/automobile/ford-fiesta-5p-1-5-ecoblue-connect-ss-85cv/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -3411,10 +3359,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "9023163"
  },
- "https://azzurrastore.it/automobile/ford-kuga-1-5-ecoblue-connect-2wd-120cv-2/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "1268411"
- },
  "https://azzurrastore.it/automobile/ford-kuga-1-5-ecoblue-connect-2wd-120cv-3/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1268644"
@@ -3470,10 +3414,6 @@
  "https://azzurrastore.it/automobile/ford-kuga-1-5-tdci-edition-ss-2wd-120cv-powershift/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1244676"
- },
- "https://azzurrastore.it/automobile/ford-kuga-1-5-tdci-plus-ss-2wd-120cv/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1275322"
  },
  "https://azzurrastore.it/automobile/ford-kuga-1-5-tdci-titanium-ss-2wd-120cv-my18/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -3607,14 +3547,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1304594"
  },
- "https://azzurrastore.it/automobile/ford-kuga-2-5-phev-st-line-x-2wd-225cv-cvt-2/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "2110892"
- },
- "https://azzurrastore.it/automobile/ford-kuga-2-5-phev-st-line-x-2wd-225cv-cvt-3/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "1273011"
- },
  "https://azzurrastore.it/automobile/ford-kuga-2-5-phev-st-line-x-2wd-225cv-cvt-4/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1286239"
@@ -3686,10 +3618,6 @@
  "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-st-line-ss-125cv-16/": {
   "checked": "2026-12-11T10:10:26.534002+00:00",
   "stock": "1320768"
- },
- "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-st-line-ss-125cv-2/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "1252890"
  },
  "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-st-line-ss-125cv-3/": {
   "checked": "2026-12-13T15:56:54.820040+00:00",
@@ -3763,10 +3691,6 @@
   "checked": "2026-12-11T10:10:26.534002+00:00",
   "stock": "1319464"
  },
- "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-st-line-x-ss-125cv/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "5510317"
- },
  "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-design-ss-125cv-2/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1301709"
@@ -3790,14 +3714,6 @@
  "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-design-ss-125cv/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1272248"
- },
- "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-10/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1272636"
- },
- "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-11/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1270751"
  },
  "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-12/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -3922,14 +3838,6 @@
  "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-7/": {
   "checked": "2026-12-15T16:59:09.337296+00:00",
   "stock": "5510134"
- },
- "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-8/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "1271276"
- },
- "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-9/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "1248316"
  },
  "https://azzurrastore.it/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-auto/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -4347,10 +4255,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "4029508"
  },
- "https://azzurrastore.it/automobile/jeep-avenger-full-electric-summit-fwd-156cv-auto/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2112945"
- },
  "https://azzurrastore.it/automobile/jeep-compass-1-2-turbo-48v-e-hybrid-summit-fwd-145cv-edct6-10/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "4033898"
@@ -4431,10 +4335,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2100608"
  },
- "https://azzurrastore.it/automobile/jeep-compass-1-3-turbo-t4-phev-limited-4xe-at6-3/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1269995"
- },
  "https://azzurrastore.it/automobile/jeep-compass-1-3-turbo-t4-phev-limited-4xe-at6-4/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1286280"
@@ -4511,10 +4411,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2114867"
  },
- "https://azzurrastore.it/automobile/jeep-compass-1-4-m-air-limited-4wd-170cv-auto-my19/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "1258438"
- },
  "https://azzurrastore.it/automobile/jeep-compass-1-4-m-air-night-eagle-2wd-140cv-my19-2/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2109372"
@@ -4583,10 +4479,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2123686"
  },
- "https://azzurrastore.it/automobile/jeep-compass-1-5-turbo-t4-mhev-night-eagle-2wd-130cv-dct/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "4030322"
- },
  "https://azzurrastore.it/automobile/jeep-compass-1-5-turbo-t4-mhev-summit-2wd-130cv-dct-2/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2121920"
@@ -4646,14 +4538,6 @@
  "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-limited-2wd-130cv-17/": {
   "checked": "2026-12-15T16:59:09.337296+00:00",
   "stock": "2112093"
- },
- "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-limited-2wd-130cv-2/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "2112107"
- },
- "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-limited-2wd-130cv-3/": {
-  "checked": "2026-12-12T16:52:48.534156+00:00",
-  "stock": "2110157"
  },
  "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-limited-2wd-130cv-4/": {
   "checked": "2026-12-13T15:56:54.820040+00:00",
@@ -4778,14 +4662,6 @@
  "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-night-eagle-2wd-130cv-27/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "4030598"
- },
- "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-night-eagle-2wd-130cv-28/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "2109241"
- },
- "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-night-eagle-2wd-130cv-29/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "2112101"
  },
  "https://azzurrastore.it/automobile/jeep-compass-1-6-mjt-night-eagle-2wd-130cv-3/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -4963,10 +4839,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1302930"
  },
- "https://azzurrastore.it/automobile/jeep-compass-2-0-mjt-limited-4wd-140cv-auto-my19/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2111110"
- },
  "https://azzurrastore.it/automobile/jeep-compass-2-0-mjt-limited-4wd-140cv-auto/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2126658"
@@ -5022,10 +4894,6 @@
  "https://azzurrastore.it/automobile/jeep-renegade-1-0-t3-limited-2wd-3/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2102891"
- },
- "https://azzurrastore.it/automobile/jeep-renegade-1-0-t3-limited-2wd-4/": {
-  "checked": "2026-12-11T10:10:26.534002+00:00",
-  "stock": "2108523"
  },
  "https://azzurrastore.it/automobile/jeep-renegade-1-0-t3-limited-2wd-5/": {
   "checked": "2026-12-13T15:56:54.820040+00:00",
@@ -5258,10 +5126,6 @@
  "https://azzurrastore.it/automobile/jeep-renegade-1-3-t4-phev-s-4xe-at6/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2096162"
- },
- "https://azzurrastore.it/automobile/jeep-renegade-1-3-t4-phev-trailhawk-4xe-at6/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "2110825"
  },
  "https://azzurrastore.it/automobile/jeep-renegade-1-3-t4-s-2wd-150cv-ddct/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -5499,10 +5363,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2111232"
  },
- "https://azzurrastore.it/automobile/lancia-ypsilon-1-0-firefly-hybrid-gold-plus-ss-70cv-5p-ti/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "2108649"
- },
  "https://azzurrastore.it/automobile/lancia-ypsilon-1-0-firefly-hybrid-gold-ss-70cv-2/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2113897"
@@ -5551,10 +5411,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2115498"
  },
- "https://azzurrastore.it/automobile/lancia-ypsilon-1-0-firefly-hybrid-oro-ss-70cv-2/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2112797"
- },
  "https://azzurrastore.it/automobile/lancia-ypsilon-1-0-firefly-hybrid-oro-ss-70cv-3/": {
   "checked": "2026-12-13T15:56:54.820040+00:00",
   "stock": "2114935"
@@ -5582,10 +5438,6 @@
  "https://azzurrastore.it/automobile/lancia-ypsilon-1-0-firefly-hybrid-oro-ss-70cv-9/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "2113800"
- },
- "https://azzurrastore.it/automobile/lancia-ypsilon-1-0-firefly-hybrid-oro-ss-70cv/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "2111235"
  },
  "https://azzurrastore.it/automobile/lancia-ypsilon-1-0-firefly-hybrid-platino-ss-70cv-10/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -5847,10 +5699,6 @@
   "checked": "2026-12-15T16:59:09.337296+00:00",
   "stock": "2112225"
  },
- "https://azzurrastore.it/automobile/opel-astra-sports-tourer-1-2-t-ultimate-ss-145cv/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1279761"
- },
  "https://azzurrastore.it/automobile/opel-astra-sports-tourer-1-5-cdti-ultimate-ss-122cv/": {
   "checked": "2026-12-12T16:52:48.534156+00:00",
   "stock": "1296844"
@@ -5974,10 +5822,6 @@
  "https://azzurrastore.it/automobile/opel-mokka-x-1-4-t-innovation-gpl-tech-4x2-140cv/": {
   "checked": "2026-12-13T15:56:54.820040+00:00",
   "stock": "5510980"
- },
- "https://azzurrastore.it/automobile/opel-mokka-x-1-6-business-ss-4x2-115cv-2/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1271253"
  },
  "https://azzurrastore.it/automobile/opel-mokka-x-1-6-business-ss-4x2-115cv/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -6507,10 +6351,6 @@
   "checked": "2026-12-11T10:10:26.534002+00:00",
   "stock": "11000671"
  },
- "https://azzurrastore.it/automobile/renault-clio-5p-1-5-dci-live-75cv/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "2112977"
- },
  "https://azzurrastore.it/automobile/renault-clio-5p-1-6-rs-trophy-220cv-edc/": {
   "checked": "2026-12-09T14:48:42.453315+00:00",
   "stock": "1262545"
@@ -6530,10 +6370,6 @@
  "https://azzurrastore.it/automobile/renault-kadjar-1-5-blue-dci-equilibre-115cv-edc/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1300023"
- },
- "https://azzurrastore.it/automobile/renault-kadjar-1-5-blue-dci-life-115cv/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "1275043"
  },
  "https://azzurrastore.it/automobile/renault-kadjar-1-5-blue-dci-sport-edition2-115cv-edc/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
@@ -6687,10 +6523,6 @@
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "5535799"
  },
- "https://azzurrastore.it/automobile/renault-twizy/": {
-  "checked": "2026-12-10T16:50:09.887685+00:00",
-  "stock": "5503202"
- },
  "https://azzurrastore.it/automobile/renault-zoe-intens-r110-108cv/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "5451959"
@@ -6706,10 +6538,6 @@
  "https://azzurrastore.it/automobile/seat-ateca-1-5-ecotsi-fr-150cv-dsg/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
   "stock": "1317323"
- },
- "https://azzurrastore.it/automobile/skoda-karoq-1-5-tsi-ambition-dsg/": {
-  "checked": "2026-12-15T16:59:09.337296+00:00",
-  "stock": "1272269"
  },
  "https://azzurrastore.it/automobile/smart-forfour-0-9-t-passion-90cv-twinamic-my18/": {
   "checked": "2026-12-10T16:50:09.887685+00:00",
