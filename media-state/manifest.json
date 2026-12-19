@@ -777,6 +777,18 @@
 "style": "premium",
 "updated": "2026-12-14T14:29:18Z"
 },
+"1250103": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "8f0d8c1a6e53",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-19T02:35:01Z"
+},
 "1251780": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -788,18 +800,6 @@
 "role": "capofila",
 "style": "premium",
 "updated": "2026-12-14T15:08:47Z"
-},
-"1251837": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "955234238125",
-"role": "capofila",
-"style": "premium",
-"updated": "2026-12-14T14:28:46Z"
 },
 "1251868": {
 "files": {
@@ -837,18 +837,6 @@
 "style": "premium",
 "updated": "2026-12-14T14:28:50Z"
 },
-"1252887": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "4e4838b9a6e0",
-"role": "capofila",
-"style": "premium",
-"updated": "2026-12-14T14:31:26Z"
-},
 "1252890": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -872,18 +860,6 @@
 "role": "capofila",
 "style": "premium",
 "updated": "2026-12-14T14:32:33Z"
-},
-"1254129": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "147b93e96621",
-"role": "capofila",
-"style": "premium",
-"updated": "2026-12-14T14:33:17Z"
 },
 "1254305": {
 "files": {
@@ -1065,6 +1041,18 @@
 "style": "premium",
 "updated": "2026-12-14T14:34:29Z"
 },
+"1262150": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "f455b11e91e5",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-19T02:32:33Z"
+},
 "1262172": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -1113,6 +1101,30 @@
 "style": "premium",
 "updated": "2026-12-14T14:32:33Z"
 },
+"1263131": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "dea0576161a1",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-19T02:36:19Z"
+},
+"1264636": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "c0d656bbb401",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-19T02:31:16Z"
+},
 "1265288": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -1124,6 +1136,18 @@
 "role": "capofila",
 "style": "premium",
 "updated": "2026-12-14T14:37:35Z"
+},
+"1266643": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "dea8d6825158",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-19T02:29:57Z"
 },
 "1266871": {
 "files": {
@@ -1772,18 +1796,6 @@
 "role": "capofila",
 "style": "premium",
 "updated": "2026-12-14T14:45:24Z"
-},
-"1277801": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "cf4bb5637c21",
-"role": "capofila",
-"style": "premium",
-"updated": "2026-12-18T04:12:35Z"
 },
 "1277851": {
 "files": {
@@ -3174,18 +3186,6 @@
 "role": "capofila",
 "style": "premium",
 "updated": "2026-12-14T15:10:58Z"
-},
-"1306801": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "8aac32dca8f3",
-"role": "capofila",
-"style": "premium",
-"updated": "2026-12-14T15:01:29Z"
 },
 "1306953": {
 "files": {
@@ -6783,6 +6783,50 @@
 "style": "premium",
 "updated": "2026-12-15T17:11:39Z"
 },
+"2106873": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "6bf33d206ae4",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-19T02:37:47Z"
+},
+"2106879": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "5f9f123e3f41",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-19T02:37:51Z"
+},
+"2106881": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "2b87807d95ff",
+"role": "capofila",
+"style": "promo",
+"updated": "2026-12-19T02:23:02Z"
+},
+"2106884": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "13e44fc5f6f8",
+"role": "capofila",
+"style": "promo",
+"updated": "2026-12-19T02:24:21Z"
+},
 "2106885": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -6794,6 +6838,16 @@
 "role": "capofila",
 "style": "promo",
 "updated": "2026-12-15T02:23:20Z"
+},
+"2106886": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "a1d2da6e3de6",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-19T02:37:55Z"
 },
 "2106887": {
 "files": {
@@ -6819,17 +6873,25 @@
 "style": "promo",
 "updated": "2026-12-15T17:04:37Z"
 },
-"2107360": {
+"2106891": {
 "files": {
 "img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
+"img_4x5": "img_4x5.jpg"
 },
-"fp": "3a537a546841",
-"role": "capofila",
+"fp": "dab04b7a0f4b",
+"role": "gemella",
 "style": "promo",
-"updated": "2026-12-14T14:30:10Z"
+"updated": "2026-12-19T02:24:26Z"
+},
+"2106892": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "a19a657b9dd2",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-19T02:24:31Z"
 },
 "2107369": {
 "files": {
@@ -6840,6 +6902,18 @@
 "role": "gemella",
 "style": "promo",
 "updated": "2026-12-14T15:00:08Z"
+},
+"2107371": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "4fefe8126532",
+"role": "capofila",
+"style": "promo",
+"updated": "2026-12-19T02:39:10Z"
 },
 "2107373": {
 "files": {
@@ -6903,16 +6977,6 @@
 "style": "promo",
 "updated": "2026-12-15T17:11:43Z"
 },
-"2107382": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg"
-},
-"fp": "818ca9b40209",
-"role": "gemella",
-"style": "promo",
-"updated": "2026-12-14T14:31:22Z"
-},
 "2107384": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -6946,16 +7010,6 @@
 "role": "gemella",
 "style": "promo",
 "updated": "2026-12-17T02:23:17Z"
-},
-"2107387": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg"
-},
-"fp": "54bf953a99f1",
-"role": "gemella",
-"style": "promo",
-"updated": "2026-12-14T14:28:54Z"
 },
 "2107389": {
 "files": {
@@ -7025,6 +7079,18 @@
 "style": "promo",
 "updated": "2026-12-14T15:46:06Z"
 },
+"2108495": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "d769a4426f4a",
+"role": "capofila",
+"style": "promo",
+"updated": "2026-12-19T02:28:43Z"
+},
 "2108519": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -7057,6 +7123,38 @@
 "style": "promo",
 "updated": "2026-12-17T02:33:39Z"
 },
+"2108525": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "b59115dd2ec7",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-19T02:27:19Z"
+},
+"2108526": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "aec2e0e096c0",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-19T02:27:23Z"
+},
+"2108580": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "f22ff9edf26f",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-19T02:33:44Z"
+},
 "2108649": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -7080,6 +7178,18 @@
 "role": "capofila",
 "style": "premium",
 "updated": "2026-12-14T14:32:20Z"
+},
+"2108652": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "91446fbeb7a8",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-19T02:37:37Z"
 },
 "2108653": {
 "files": {
@@ -7160,6 +7270,16 @@
 "role": "gemella",
 "style": "promo",
 "updated": "2026-12-18T04:25:24Z"
+},
+"2109238": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "af60965d4994",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-19T02:37:42Z"
 },
 "2109240": {
 "files": {
@@ -7396,18 +7516,6 @@
 "role": "gemella",
 "style": "promo",
 "updated": "2026-12-14T14:34:02Z"
-},
-"2110112": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "4f263365173e",
-"role": "capofila",
-"style": "premium",
-"updated": "2026-12-14T14:42:48Z"
 },
 "2110156": {
 "files": {
@@ -8210,14 +8318,12 @@
 "2114406": {
 "files": {
 "img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
+"img_4x5": "img_4x5.jpg"
 },
-"fp": "729d11cc3326",
-"role": "capofila",
+"fp": "f5c1ccbfffde",
+"role": "gemella",
 "style": "promo",
-"updated": "2026-12-18T04:30:20Z"
+"updated": "2026-12-19T02:39:16Z"
 },
 "2114407": {
 "files": {
@@ -11269,18 +11375,6 @@
 "style": "premium",
 "updated": "2026-12-14T15:27:34Z"
 },
-"2125486": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "5ad410215218",
-"role": "capofila",
-"style": "premium",
-"updated": "2026-12-14T15:12:08Z"
-},
 "2125490": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -12277,18 +12371,6 @@
 "style": "promo",
 "updated": "2026-12-14T15:28:47Z"
 },
-"2127483": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "104cd99a73a7",
-"role": "capofila",
-"style": "promo",
-"updated": "2026-12-14T15:50:08Z"
-},
 "2127485": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -12995,6 +13077,18 @@
 "style": "promo",
 "updated": "2026-12-14T14:25:19Z"
 },
+"4028151": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "4357d88ab88e",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-19T02:25:57Z"
+},
 "4028353": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -13114,18 +13208,6 @@
 "role": "gemella",
 "style": "promo",
 "updated": "2026-12-14T14:30:45Z"
-},
-"4029937": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "38a2ce977c25",
-"role": "capofila",
-"style": "promo",
-"updated": "2026-12-14T14:30:05Z"
 },
 "4030307": {
 "files": {
@@ -13304,16 +13386,6 @@
 "role": "gemella",
 "style": "promo",
 "updated": "2026-12-14T14:42:22Z"
-},
-"4030760": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg"
-},
-"fp": "7a36f550d922",
-"role": "gemella",
-"style": "promo",
-"updated": "2026-12-14T15:30:37Z"
 },
 "4030794": {
 "files": {
@@ -14129,6 +14201,16 @@
 "style": "promo",
 "updated": "2026-12-14T16:19:57Z"
 },
+"4033809": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "499d82c518cd",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-19T02:40:39Z"
+},
 "4033812": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -14164,6 +14246,16 @@
 "role": "capofila",
 "style": "promo",
 "updated": "2026-12-14T16:11:03Z"
+},
+"4033816": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "9b828b9058c0",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-19T02:40:45Z"
 },
 "4033881": {
 "files": {
@@ -14427,6 +14519,18 @@
 "style": "promo",
 "updated": "2026-12-14T14:30:39Z"
 },
+"5505894": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "fe922ce15d7a",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-19T02:27:15Z"
+},
 "5506237": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -14450,18 +14554,6 @@
 "role": "capofila",
 "style": "premium",
 "updated": "2026-12-14T14:33:07Z"
-},
-"5507224": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "b48cedc637fd",
-"role": "capofila",
-"style": "premium",
-"updated": "2026-12-16T02:21:28Z"
 },
 "5507256": {
 "files": {
@@ -17182,10 +17274,10 @@
 "video_4x5": "video_4x5.mp4",
 "video_9x16": "video_9x16.mp4"
 },
-"fp": "527a675ed6de",
+"fp": "6faecba8869d",
 "role": "capofila",
 "style": "premium",
-"updated": "2026-12-14T15:24:36Z"
+"updated": "2026-12-19T02:40:35Z"
 },
 "9021740": {
 "files": {
@@ -17918,18 +18010,6 @@
 "role": "capofila",
 "style": "premium",
 "updated": "2026-12-14T15:26:44Z"
-},
-"9022806": {
-"files": {
-"img_1x1": "img_1x1.jpg",
-"img_4x5": "img_4x5.jpg",
-"video_4x5": "video_4x5.mp4",
-"video_9x16": "video_9x16.mp4"
-},
-"fp": "6d35bddd5a75",
-"role": "capofila",
-"style": "premium",
-"updated": "2026-12-14T15:16:07Z"
 },
 "9022827": {
 "files": {
