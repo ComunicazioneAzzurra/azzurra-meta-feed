@@ -1,77 +1,67 @@
 [
  {
-  "vehicle_id": "2107360",
-  "group": "k-555fc172d7",
+  "vehicle_id": "2107348",
+  "group": "k-ba469c7b3c",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "1252887",
-  "group": "u-1252887",
+  "vehicle_id": "1253566",
+  "group": "u-1253566",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "1254129",
-  "group": "u-1254129",
+  "vehicle_id": "1264073",
+  "group": "u-1264073",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "5507224",
-  "group": "u-5507224",
+  "vehicle_id": "2031533",
+  "group": "u-2031533",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "1251837",
-  "group": "u-1251837",
+  "vehicle_id": "2059310",
+  "group": "u-2059310",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "2126408",
-  "group": "k-ba0c927f03",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "2107513",
-  "group": "u-2107513",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "2106873",
+  "vehicle_id": "2106864",
   "group": "k-2b3fe439b8",
-  "reason": "cambio capofila"
+  "reason": "nuova auto"
  },
  {
-  "vehicle_id": "2106879",
+  "vehicle_id": "2106884",
   "group": "k-df4899165b",
-  "reason": "cambio capofila"
- },
- {
-  "vehicle_id": "1321177",
-  "group": "u-1321177",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "1321787",
-  "group": "u-1321787",
+  "vehicle_id": "4028151",
+  "group": "u-4028151",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "1322088",
-  "group": "u-1322088",
+  "vehicle_id": "5505894",
+  "group": "u-5505894",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "9023508",
-  "group": "u-9023508",
+  "vehicle_id": "2108495",
+  "group": "k-b02164565f",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "9023531",
-  "group": "u-9023531",
+  "vehicle_id": "1266643",
+  "group": "u-1266643",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "9023582",
-  "group": "u-9023582",
+  "vehicle_id": "1264636",
+  "group": "u-1264636",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1262150",
+  "group": "u-1262150",
   "reason": "nuova auto"
  }
 ]
