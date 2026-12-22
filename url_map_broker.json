@@ -43,6 +43,10 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033917"
  },
+ "https://brokerautomobili.com/automobile/alfa-romeo-junior-1-2-ibrida-sprint-145cv-edct6-4/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "4033659"
+ },
  "https://brokerautomobili.com/automobile/alfa-romeo-junior-1-2-ibrida-sprint-145cv-edct6/": {
   "checked": "2026-12-20T02:20:13.101124+00:00",
   "stock": "4033660"
@@ -239,10 +243,6 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2102041"
  },
- "https://brokerautomobili.com/automobile/alfa-romeo-tonale-1-5-hybrid-speciale-160cv-tct7-2/": {
-  "checked": "2026-12-20T02:20:13.101124+00:00",
-  "stock": "2127637"
- },
  "https://brokerautomobili.com/automobile/alfa-romeo-tonale-1-5-hybrid-speciale-160cv-tct7/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1306380"
@@ -387,6 +387,14 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "9023144"
  },
+ "https://brokerautomobili.com/automobile/audi-q2-35-2-0-tdi-s-line-edition-s-tronic-2/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "9023529"
+ },
+ "https://brokerautomobili.com/automobile/audi-q2-35-2-0-tdi-s-line-edition-s-tronic-3/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "9023530"
+ },
  "https://brokerautomobili.com/automobile/audi-q2-35-2-0-tdi-s-line-edition-s-tronic/": {
   "checked": "2026-12-19T02:17:27.769833+00:00",
   "stock": "9023531"
@@ -396,7 +404,7 @@
   "stock": "9023332"
  },
  "https://brokerautomobili.com/automobile/audi-q3-sportback-2-0-tdi-s-line-edition-150cv-s-tronic-3/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "9023333"
  },
  "https://brokerautomobili.com/automobile/audi-q3-sportback-2-0-tdi-s-line-edition-150cv-s-tronic-4/": {
@@ -588,7 +596,7 @@
   "stock": "2119080"
  },
  "https://brokerautomobili.com/automobile/citroen-c4-1-2-puretech-plus-ss-130cv-8/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2119079"
  },
  "https://brokerautomobili.com/automobile/citroen-c4-1-2-puretech-plus-ss-130cv-9/": {
@@ -679,6 +687,10 @@
   "checked": "2026-12-20T02:20:13.101124+00:00",
   "stock": "5586388"
  },
+ "https://brokerautomobili.com/automobile/dacia-duster-1-0-tce-expression-gpl-4x2-100cv-3/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "5589542"
+ },
  "https://brokerautomobili.com/automobile/dacia-duster-1-0-tce-expression-gpl-4x2-100cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5582333"
@@ -723,10 +735,6 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1312363"
  },
- "https://brokerautomobili.com/automobile/dacia-duster-1-0-tce-prestige-up-gpl-4x2-100cv-5/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "5582174"
- },
  "https://brokerautomobili.com/automobile/dacia-duster-1-0-tce-prestige-up-gpl-4x2-100cv-6/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5581129"
@@ -746,6 +754,10 @@
  "https://brokerautomobili.com/automobile/dacia-duster-1-3-tce-extreme-4x2-150cv-edc-fap/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5528767"
+ },
+ "https://brokerautomobili.com/automobile/dacia-duster-1-5-blue-dci-expression-4x4-115cv-2/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "5590233"
  },
  "https://brokerautomobili.com/automobile/dacia-duster-1-5-blue-dci-expression-4x4-115cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -1060,7 +1072,7 @@
   "stock": "2127987"
  },
  "https://brokerautomobili.com/automobile/fiat-500-500e-42-kwh-icon/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000332"
  },
  "https://brokerautomobili.com/automobile/fiat-500-500e-42-kwh-la-prima-2/": {
@@ -1284,7 +1296,7 @@
   "stock": "2110082"
  },
  "https://brokerautomobili.com/automobile/fiat-500x-1-0-t3-sport-120cv-12/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2106885"
  },
  "https://brokerautomobili.com/automobile/fiat-500x-1-0-t3-sport-120cv-13/": {
@@ -1627,10 +1639,6 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4032736"
  },
- "https://brokerautomobili.com/automobile/fiat-doblo-doblo-passo-corto-1-5-d-doblo-100cv-2/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "4032734"
- },
  "https://brokerautomobili.com/automobile/fiat-doblo-doblo-passo-corto-1-5-d-doblo-100cv-3/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4032742"
@@ -1683,13 +1691,13 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2127480"
  },
+ "https://brokerautomobili.com/automobile/fiat-doblo-doblo-van-m-1-5-diesel-100cv-7/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "9023327"
+ },
  "https://brokerautomobili.com/automobile/fiat-doblo-doblo-van-m-1-5-diesel-100cv-8/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "9023327"
- },
- "https://brokerautomobili.com/automobile/fiat-doblo-doblo-van-m-1-5-diesel-100cv-9/": {
-  "checked": "2026-12-17T02:19:17.378815+00:00",
-  "stock": "9023330"
  },
  "https://brokerautomobili.com/automobile/fiat-doblo-doblo-van-m-1-5-diesel-100cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -2231,8 +2239,8 @@
   "checked": "2026-12-20T02:20:13.101124+00:00",
   "stock": "2128367"
  },
- "https://brokerautomobili.com/automobile/fiat-pandina-1-0-firefly-hybrid-pop-ss-70cv-2/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
+ "https://brokerautomobili.com/automobile/fiat-pandina-1-0-firefly-hybrid-pop-ss-70cv/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2123109"
  },
  "https://brokerautomobili.com/automobile/fiat-pandina-1-0-firefly-hybrid-ss-70cv-10/": {
@@ -2391,6 +2399,10 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033406"
  },
+ "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-16/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "4033411"
+ },
  "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-17/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033409"
@@ -2419,17 +2431,9 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033416"
  },
- "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-23/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "4033418"
- },
  "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-24/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033421"
- },
- "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-25/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "4033422"
  },
  "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-26/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -2460,8 +2464,8 @@
   "stock": "4033571"
  },
  "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-32/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
-  "stock": "4033573"
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "4033577"
  },
  "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-34/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -2475,9 +2479,9 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033578"
  },
- "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-37/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "2128372"
+ "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-38/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "4033807"
  },
  "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-39/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -2487,22 +2491,6 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033319"
  },
- "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-40/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "4033643"
- },
- "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-42/": {
-  "checked": "2026-12-19T02:17:27.769833+00:00",
-  "stock": "4033807"
- },
- "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-44/": {
-  "checked": "2026-12-19T02:17:27.769833+00:00",
-  "stock": "4033809"
- },
- "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-47/": {
-  "checked": "2026-12-19T02:17:27.769833+00:00",
-  "stock": "4033330"
- },
  "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-5/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033320"
@@ -2511,6 +2499,14 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033321"
  },
+ "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-7/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "4033330"
+ },
+ "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-9/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "4033331"
+ },
  "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv/": {
   "checked": "2026-12-21T02:18:10.114172+00:00",
   "stock": "4033257"
@@ -2518,10 +2514,6 @@
  "https://brokerautomobili.com/automobile/fiat-punto-5p-1-3-mjt-16v-easy-75cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "9022986"
- },
- "https://brokerautomobili.com/automobile/fiat-punto-5p-1-3-mjt-ii-16v-lounge-eco-ss-85cv-e5-2/": {
-  "checked": "2026-12-17T02:19:17.378815+00:00",
-  "stock": "9023354"
  },
  "https://brokerautomobili.com/automobile/fiat-punto-5p-1-4-easypower-street-gpl-e6/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -2715,9 +2707,9 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2126938"
  },
- "https://brokerautomobili.com/automobile/fiat-ulysse-combi-m1-m-2-2-diesel-180cv-ss-auto-6/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "2126940"
+ "https://brokerautomobili.com/automobile/fiat-ulysse-combi-m1-m-2-2-diesel-180cv-ss-auto/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "2126893"
  },
  "https://brokerautomobili.com/automobile/fiat-ulysse-combi-m1-xl-2-2-diesel-180cv-ss-auto-2/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -2758,10 +2750,6 @@
  "https://brokerautomobili.com/automobile/fiat-ulysse-m1-xl-2-2-diesel-180cv-ss-auto/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2126894"
- },
- "https://brokerautomobili.com/automobile/ford-b-max-1-0-ecoboost-titanium-100cv/": {
-  "checked": "2026-12-20T02:20:13.101124+00:00",
-  "stock": "5583047"
  },
  "https://brokerautomobili.com/automobile/ford-b-max-1-6-tdci-95cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -2987,10 +2975,6 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1258930"
  },
- "https://brokerautomobili.com/automobile/ford-fiesta-5p-1-1-connect-ss-75cv-my20-75/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "1259877"
- },
  "https://brokerautomobili.com/automobile/ford-fiesta-5p-1-1-plus-gpl-75cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1267485"
@@ -3006,10 +2990,6 @@
  "https://brokerautomobili.com/automobile/ford-fiesta-5p-1-1-titanium-gpl-75cv-3/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1305039"
- },
- "https://brokerautomobili.com/automobile/ford-fiesta-5p-1-1-titanium-gpl-75cv-4/": {
-  "checked": "2026-12-16T02:15:55.016033+00:00",
-  "stock": "1321024"
  },
  "https://brokerautomobili.com/automobile/ford-fiesta-5p-1-1-titanium-gpl-75cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -3560,7 +3540,7 @@
   "stock": "1296788"
  },
  "https://brokerautomobili.com/automobile/ford-kuga-2-5-phev-st-line-x-2wd-225cv-cvt-8/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "1315393"
  },
  "https://brokerautomobili.com/automobile/ford-kuga-2-5-phev-st-line-x-2wd-225cv-cvt-9/": {
@@ -3612,7 +3592,7 @@
   "stock": "1320768"
  },
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-st-line-ss-125cv-2/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "1252890"
  },
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-st-line-ss-125cv-3/": {
@@ -3694,6 +3674,10 @@
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-st-line-x-ss-125cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5510317"
+ },
+ "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-titanium-125cv/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "1321804"
  },
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-titanium-design-ss-125cv-2/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -3820,7 +3804,7 @@
   "stock": "1318392"
  },
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-33/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2128555"
  },
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-titanium-ss-125cv-34/": {
@@ -3868,7 +3852,7 @@
   "stock": "1252885"
  },
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-titanium-x-ss-125cv-2/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "1307903"
  },
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-titanium-x-ss-125cv-3/": {
@@ -3882,10 +3866,6 @@
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-titanium-ss-125cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1259840"
- },
- "https://brokerautomobili.com/automobile/ford-ranger-ranger-wolftrack/": {
-  "checked": "2026-12-19T02:17:27.769833+00:00",
-  "stock": "1314492"
  },
  "https://brokerautomobili.com/automobile/ford-ranger-raptor/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -4020,7 +4000,7 @@
   "stock": "9022853"
  },
  "https://brokerautomobili.com/automobile/hyundai-i30-5p-1-6-crdi-comfort-110cv/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000467"
  },
  "https://brokerautomobili.com/automobile/hyundai-ix20-1-6-mpi-app-mode-comfort-pack-econext-gpl/": {
@@ -4168,7 +4148,7 @@
   "stock": "9022904"
  },
  "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-summit-fwd-110cv-edct6-7/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "9022905"
  },
  "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-summit-fwd-110cv-edct6-8/": {
@@ -4228,7 +4208,7 @@
   "stock": "2125577"
  },
  "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-summit-fwd-100cv-15/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2128357"
  },
  "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-summit-fwd-100cv-16/": {
@@ -4251,6 +4231,14 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2120007"
  },
+ "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-summit-fwd-100cv-20/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "2128355"
+ },
+ "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-summit-fwd-100cv-21/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "2128362"
+ },
  "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-summit-fwd-100cv-3/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2121509"
@@ -4268,7 +4256,7 @@
   "stock": "2123626"
  },
  "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-summit-fwd-100cv-7/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2121510"
  },
  "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-summit-fwd-100cv-8/": {
@@ -4534,10 +4522,6 @@
  "https://brokerautomobili.com/automobile/jeep-compass-1-5-turbo-t4-mhev-summit-2wd-130cv-dct/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2117616"
- },
- "https://brokerautomobili.com/automobile/jeep-compass-1-6-mjt-80-anniversario-2wd-130cv/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "1313670"
  },
  "https://brokerautomobili.com/automobile/jeep-compass-1-6-mjt-limited-2wd-120cv-my19-2/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -4856,8 +4840,12 @@
   "stock": "4030605"
  },
  "https://brokerautomobili.com/automobile/jeep-compass-1-6-mjt-s-2wd-130cv-11/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2127741"
+ },
+ "https://brokerautomobili.com/automobile/jeep-compass-1-6-mjt-s-2wd-130cv-12/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "2110646"
  },
  "https://brokerautomobili.com/automobile/jeep-compass-1-6-mjt-s-2wd-130cv-2/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -4872,7 +4860,7 @@
   "stock": "2109258"
  },
  "https://brokerautomobili.com/automobile/jeep-compass-1-6-mjt-s-2wd-130cv-5/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2110643"
  },
  "https://brokerautomobili.com/automobile/jeep-compass-1-6-mjt-s-2wd-130cv-6/": {
@@ -4966,6 +4954,10 @@
  "https://brokerautomobili.com/automobile/jeep-renegade-1-0-t3-limited-2wd-5/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2102906"
+ },
+ "https://brokerautomobili.com/automobile/jeep-renegade-1-0-t3-limited-2wd-6/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "2102900"
  },
  "https://brokerautomobili.com/automobile/jeep-renegade-1-0-t3-limited-2wd-7/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -5208,7 +5200,7 @@
   "stock": "2123083"
  },
  "https://brokerautomobili.com/automobile/jeep-renegade-1-5-turbo-t4-mhev-2wd-dct/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2123081"
  },
  "https://brokerautomobili.com/automobile/jeep-renegade-1-5-turbo-t4-mhev-limited-2wd-130cv-dct-10/": {
@@ -5328,7 +5320,7 @@
   "stock": "1275036"
  },
  "https://brokerautomobili.com/automobile/jeep-renegade-1-6-mjt-limited-fwd-120cv/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000022"
  },
  "https://brokerautomobili.com/automobile/jeep-renegade-1-6-mjt-longitude-2wd-120cv-ddct-2/": {
@@ -5455,13 +5447,13 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2121136"
  },
+ "https://brokerautomobili.com/automobile/lancia-ypsilon-1-0-firefly-hybrid-gold-ss-70cv-5p-ti-2/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "2115749"
+ },
  "https://brokerautomobili.com/automobile/lancia-ypsilon-1-0-firefly-hybrid-gold-ss-70cv-5p-ti-3/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2115749"
- },
- "https://brokerautomobili.com/automobile/lancia-ypsilon-1-0-firefly-hybrid-gold-ss-70cv-5p-ti-4/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "2112764"
  },
  "https://brokerautomobili.com/automobile/lancia-ypsilon-1-0-firefly-hybrid-gold-ss-70cv-5p-ti/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -5534,10 +5526,6 @@
  "https://brokerautomobili.com/automobile/lancia-ypsilon-1-0-firefly-hybrid-platino-ss-70cv-13/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2114442"
- },
- "https://brokerautomobili.com/automobile/lancia-ypsilon-1-0-firefly-hybrid-platino-ss-70cv-14/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "2121090"
  },
  "https://brokerautomobili.com/automobile/lancia-ypsilon-1-0-firefly-hybrid-platino-ss-70cv-15/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -5631,6 +5619,14 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2125490"
  },
+ "https://brokerautomobili.com/automobile/lancia-ypsilon-1-2-silver-ecochic-gpl-69cv/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "1319136"
+ },
+ "https://brokerautomobili.com/automobile/lancia-ypsilon-1-2-silver-gpl-69cv/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "5588580"
+ },
  "https://brokerautomobili.com/automobile/lancia-ypsilon-1-3-mjt-gold-ss-95cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5576066"
@@ -5687,6 +5683,10 @@
   "checked": "2026-12-19T02:17:27.769833+00:00",
   "stock": "1310176"
  },
+ "https://brokerautomobili.com/automobile/mercedes-benz-classe-a-a-200-d-amg-line-advanced-plus-auto/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "9023364"
+ },
  "https://brokerautomobili.com/automobile/mercedes-benz-classe-b-b-180-d-executive-next/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1231546"
@@ -5696,7 +5696,7 @@
   "stock": "9023207"
  },
  "https://brokerautomobili.com/automobile/mercedes-benz-classe-c-c-sw-220-d-mhev-premium-plus-auto/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000406"
  },
  "https://brokerautomobili.com/automobile/mercedes-benz-classe-e-e-coupe-220-cdi-executive/": {
@@ -5704,7 +5704,7 @@
   "stock": "5589678"
  },
  "https://brokerautomobili.com/automobile/mercedes-benz-classe-e-e-sw-all-terrain-220-d-business-sport-4matic-auto/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "1258507"
  },
  "https://brokerautomobili.com/automobile/mercedes-benz-gla-200-d-premium-4matic-auto/": {
@@ -5724,7 +5724,7 @@
   "stock": "9023087"
  },
  "https://brokerautomobili.com/automobile/mini-countryman-mini-2-0-cooper-d-auto/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000032"
  },
  "https://brokerautomobili.com/automobile/mini-countryman-mini-2-0-cooper-d-business-auto-my18/": {
@@ -5796,7 +5796,7 @@
   "stock": "5524702"
  },
  "https://brokerautomobili.com/automobile/opel-corsa-1-2-gs-ss-100cv-2/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2127690"
  },
  "https://brokerautomobili.com/automobile/opel-corsa-1-2-gs-ss-100cv-3/": {
@@ -5804,7 +5804,7 @@
   "stock": "2127691"
  },
  "https://brokerautomobili.com/automobile/opel-corsa-1-2-gs-ss-100cv-4/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "2127689"
  },
  "https://brokerautomobili.com/automobile/opel-corsa-1-2-gs-ss-100cv-5/": {
@@ -5923,6 +5923,14 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5511274"
  },
+ "https://brokerautomobili.com/automobile/opel-vivaro-29-l2h1-1-6-bit-145cv-edition-ss-e6/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "1320053"
+ },
+ "https://brokerautomobili.com/automobile/opel-vivaro-l2h1-1-5d-120cv-enjoy-ss-mt6/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "2127593"
+ },
  "https://brokerautomobili.com/automobile/peugeot-2008-1-2-puretech-active-pack-ss-130cv-eat8/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "9022264"
@@ -5940,7 +5948,7 @@
   "stock": "5579137"
  },
  "https://brokerautomobili.com/automobile/peugeot-2008-1-2-puretech-allure-ss-100cv/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "1299922"
  },
  "https://brokerautomobili.com/automobile/peugeot-2008-1-2-puretech-allure-ss-130cv-2/": {
@@ -6032,7 +6040,7 @@
   "stock": "9021851"
  },
  "https://brokerautomobili.com/automobile/peugeot-208-1-2-puretech-allure-ss-100cv-8/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "9022061"
  },
  "https://brokerautomobili.com/automobile/peugeot-208-1-2-puretech-allure-ss-100cv-9/": {
@@ -6052,7 +6060,7 @@
   "stock": "5585290"
  },
  "https://brokerautomobili.com/automobile/peugeot-208-1-6-bluehdi-75cv-mix-e6/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000088"
  },
  "https://brokerautomobili.com/automobile/peugeot-208-5p-1-2-puretech-active-82cv/": {
@@ -6064,7 +6072,7 @@
   "stock": "9021744"
  },
  "https://brokerautomobili.com/automobile/peugeot-208-5p-1-6-bluehdi-active-75cv-2/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000465"
  },
  "https://brokerautomobili.com/automobile/peugeot-208-5p-1-6-bluehdi-active-75cv-3/": {
@@ -6086,6 +6094,10 @@
  "https://brokerautomobili.com/automobile/peugeot-3008-1-5-bluehdi-gt-line-ss-130cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5584011"
+ },
+ "https://brokerautomobili.com/automobile/peugeot-3008-1-6-e-hdi-8v-active-ss-115cv-etg6-robot-2/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "2110112"
  },
  "https://brokerautomobili.com/automobile/peugeot-3008-1-6-hybrid4-phev-gt-line-300cv-e-eat8/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -6147,10 +6159,6 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1314490"
  },
- "https://brokerautomobili.com/automobile/renault-austral-1-2-e-tech-full-hybrid-techno-esprit-alpine-200cv-auto-2/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "2127065"
- },
  "https://brokerautomobili.com/automobile/renault-austral-1-2-e-tech-full-hybrid-techno-esprit-alpine-200cv-auto-3/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5588841"
@@ -6170,6 +6178,10 @@
  "https://brokerautomobili.com/automobile/renault-captur-1-0-tce-equilibre-gpl-100cv-2/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5577867"
+ },
+ "https://brokerautomobili.com/automobile/renault-captur-1-0-tce-equilibre-gpl-100cv-3/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "1320761"
  },
  "https://brokerautomobili.com/automobile/renault-captur-1-0-tce-equilibre-gpl-100cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -6207,6 +6219,10 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5509483"
  },
+ "https://brokerautomobili.com/automobile/renault-captur-1-2-eco-g-evolution-120cv/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "5590039"
+ },
  "https://brokerautomobili.com/automobile/renault-captur-1-2-tce-intens-energy-r-link-ss-120cv-edc-e6/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5586638"
@@ -6236,7 +6252,7 @@
   "stock": "2118826"
  },
  "https://brokerautomobili.com/automobile/renault-captur-1-5-dci-intens-energy-r-link-90cv-e6/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000119"
  },
  "https://brokerautomobili.com/automobile/renault-captur-1-5-dci-sport-edition-110cv/": {
@@ -6350,6 +6366,10 @@
  "https://brokerautomobili.com/automobile/renault-clio-1-0-tce-intens-gpl-100cv-my21/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "5553075"
+ },
+ "https://brokerautomobili.com/automobile/renault-clio-1-2-tce-evolution-115cv/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "5588270"
  },
  "https://brokerautomobili.com/automobile/renault-clio-1-5-blue-dci-business-100cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -6715,6 +6735,10 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "9020260"
  },
+ "https://brokerautomobili.com/automobile/toyota-yaris-1-5h-lounge/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "2129113"
+ },
  "https://brokerautomobili.com/automobile/toyota-yaris-cross-1-5h-trend-fwd-116cv-e-cvt/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "9023438"
@@ -6759,8 +6783,12 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1237998"
  },
+ "https://brokerautomobili.com/automobile/volkswagen-t-roc-1-5-tsi-advanced-dsg/": {
+  "checked": "2026-12-22T02:17:27.785189+00:00",
+  "stock": "9023495"
+ },
  "https://brokerautomobili.com/automobile/volkswagen-taigo-1-0-tsi-life-95cv/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000441"
  },
  "https://brokerautomobili.com/automobile/volkswagen-taigo-1-0-tsi-r-line-110cv/": {
@@ -6776,7 +6804,7 @@
   "stock": "5588836"
  },
  "https://brokerautomobili.com/automobile/volvo-xc40-1-5-t2-momentum-auto-my21/": {
-  "checked": "2026-12-15T02:17:13.291742+00:00",
+  "checked": "2026-12-22T02:17:27.785189+00:00",
   "stock": "11000558"
  }
 }
