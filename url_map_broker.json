@@ -1455,6 +1455,10 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2107376"
  },
+ "https://brokerautomobili.com/automobile/fiat-500x-1-5-t4-hybrid-sport-130cv-dct-2/": {
+  "checked": "2026-12-24T02:17:32.634531+00:00",
+  "stock": "2107390"
+ },
  "https://brokerautomobili.com/automobile/fiat-500x-1-5-t4-hybrid-sport-130cv-dct/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2107384"
@@ -1614,10 +1618,6 @@
  "https://brokerautomobili.com/automobile/fiat-barchetta-1-8-16v/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "9018624"
- },
- "https://brokerautomobili.com/automobile/fiat-doblo-doblo-1-6-mjt-16v-lounge-120cv/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "2121717"
  },
  "https://brokerautomobili.com/automobile/fiat-doblo-doblo-cargo-1-6-mjt-105cv-ch1-easy-ss/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -2403,10 +2403,6 @@
   "checked": "2026-12-17T02:19:17.378815+00:00",
   "stock": "4033411"
  },
- "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-19/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "4033413"
- },
  "https://brokerautomobili.com/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-2/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033315"
@@ -2607,10 +2603,6 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2120520"
  },
- "https://brokerautomobili.com/automobile/fiat-tipo-5p-1-5-t4-hybrid-130cv-dct/": {
-  "checked": "2026-12-20T02:20:13.101124+00:00",
-  "stock": "1297949"
- },
  "https://brokerautomobili.com/automobile/fiat-tipo-5p-1-5-t4-hybrid-cross-130cv-dct-2/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2107369"
@@ -2726,10 +2718,6 @@
  "https://brokerautomobili.com/automobile/fiat-ulysse-combi-m1-xl-2-2-diesel-180cv-ss-auto/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2124507"
- },
- "https://brokerautomobili.com/automobile/fiat-ulysse-m1-2-0-bluehdi-180cv-l3h1-at8-2/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "2123063"
  },
  "https://brokerautomobili.com/automobile/fiat-ulysse-m1-2-0-bluehdi-180cv-l3h1-at8/": {
   "checked": "2026-12-23T02:19:15.428023+00:00",
@@ -2914,10 +2902,6 @@
  "https://brokerautomobili.com/automobile/ford-edge-2-0-tdci-titanium-ss-awd-210cv-powershift/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2031533"
- },
- "https://brokerautomobili.com/automobile/ford-fiesta-3p-1-4-titanium-gpl-95cv-e6/": {
-  "checked": "2026-12-18T02:56:52.116489+00:00",
-  "stock": "9022282"
  },
  "https://brokerautomobili.com/automobile/ford-fiesta-3p-1-5-tdci-titanium-75cv-e6/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
@@ -3547,6 +3531,10 @@
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1273404"
  },
+ "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-st-line-125cv/": {
+  "checked": "2026-12-24T02:17:32.634531+00:00",
+  "stock": "5587356"
+ },
  "https://brokerautomobili.com/automobile/ford-puma-1-0-ecoboost-h-st-line-design-ss-125cv/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "1301593"
@@ -4162,10 +4150,6 @@
  "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-the-north-face-4xe-145cv-edct6/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "4033087"
- },
- "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-e-hybrid-mhev-upland-4xe-145cv-edct6/": {
-  "checked": "2026-12-17T02:19:17.378815+00:00",
-  "stock": "4033093"
  },
  "https://brokerautomobili.com/automobile/jeep-avenger-1-2-turbo-longitude-fwd-100cv-2/": {
   "checked": "2026-12-20T02:20:13.101124+00:00",
@@ -5174,6 +5158,10 @@
  "https://brokerautomobili.com/automobile/jeep-renegade-1-3-t4-s-2wd-150cv-ddct/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
   "stock": "2123132"
+ },
+ "https://brokerautomobili.com/automobile/jeep-renegade-1-4-m-air-limited-fwd-140cv/": {
+  "checked": "2026-12-24T02:17:32.634531+00:00",
+  "stock": "9023503"
  },
  "https://brokerautomobili.com/automobile/jeep-renegade-1-4-m-air-longitude-fwd-140cv-auto/": {
   "checked": "2026-12-18T02:56:52.116489+00:00",
