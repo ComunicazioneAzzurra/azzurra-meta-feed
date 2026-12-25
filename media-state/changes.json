@@ -1,187 +1,187 @@
 [
  {
-  "vehicle_id": "2111235",
-  "group": "k-681f7872ac",
+  "vehicle_id": "2107390",
+  "group": "k-3a72b7e3cd",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1291152",
+  "group": "u-1291152",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1280475",
+  "group": "u-1280475",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1295333",
+  "group": "u-1295333",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2108659",
+  "group": "u-2108659",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "5518665",
+  "group": "u-5518665",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1296239",
+  "group": "u-1296239",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "5510980",
+  "group": "u-5510980",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "5514006",
+  "group": "u-5514006",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1271947",
+  "group": "k-49a9481bb2",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1232534",
+  "group": "u-1232534",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1251868",
+  "group": "u-1251868",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2115707",
+  "group": "u-2115707",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1295732",
+  "group": "u-1295732",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "4031981",
+  "group": "k-c2ea608bd1",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2083655",
+  "group": "u-2083655",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1296230",
+  "group": "u-1296230",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2115749",
+  "group": "u-2115749",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1296788",
+  "group": "u-1296788",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1252660",
+  "group": "u-1252660",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1286253",
+  "group": "u-1286253",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "5445705",
+  "group": "u-5445705",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1248313",
+  "group": "u-1248313",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1296548",
+  "group": "u-1296548",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1296684",
+  "group": "u-1296684",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2115759",
+  "group": "u-2115759",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "5531863",
+  "group": "u-5531863",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1296968",
+  "group": "u-1296968",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2116304",
+  "group": "u-2116304",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "5513911",
+  "group": "u-5513911",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "9020404",
+  "group": "u-9020404",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2115989",
+  "group": "u-2115989",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1267485",
+  "group": "u-1267485",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1268319",
+  "group": "u-1268319",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "4033706",
+  "group": "k-1744bba6a1",
   "reason": "cambio capofila"
  },
  {
-  "vehicle_id": "2114935",
-  "group": "k-a6f57547ee",
-  "reason": "cambio capofila"
- },
- {
-  "vehicle_id": "4030599",
-  "group": "k-7848de0785",
-  "reason": "cambio capofila"
- },
- {
-  "vehicle_id": "2117413",
-  "group": "u-2117413",
+  "vehicle_id": "5587356",
+  "group": "u-5587356",
   "reason": "nuova auto"
  },
  {
-  "vehicle_id": "2120715",
-  "group": "u-2120715",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "2121596",
-  "group": "k-106a09388f",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5536371",
-  "group": "u-5536371",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5556215",
-  "group": "u-5556215",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5571767",
-  "group": "u-5571767",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5575544",
-  "group": "u-5575544",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5577867",
-  "group": "u-5577867",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "9019247",
-  "group": "u-9019247",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "11000332",
-  "group": "u-11000332",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "1305199",
-  "group": "u-1305199",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "1306380",
-  "group": "u-1306380",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5509483",
-  "group": "u-5509483",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5578044",
-  "group": "u-5578044",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5578278",
-  "group": "u-5578278",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "9021327",
-  "group": "u-9021327",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "9021497",
-  "group": "u-9021497",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "9021821",
-  "group": "u-9021821",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "1251780",
-  "group": "u-1251780",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "9021837",
-  "group": "u-9021837",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "2096215",
-  "group": "u-2096215",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "2121514",
-  "group": "u-2121514",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5576086",
-  "group": "u-5576086",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "1241582",
-  "group": "u-1241582",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "1269923",
-  "group": "u-1269923",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "9021990",
-  "group": "u-9021990",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "9022068",
-  "group": "u-9022068",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "1295503",
-  "group": "u-1295503",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "2121507",
-  "group": "u-2121507",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "9022067",
-  "group": "u-9022067",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "1248412",
-  "group": "u-1248412",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "1301741",
-  "group": "u-1301741",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5589026",
-  "group": "u-5589026",
-  "reason": "nuova auto"
- },
- {
-  "vehicle_id": "5590068",
-  "group": "u-5590068",
+  "vehicle_id": "9023503",
+  "group": "u-9023503",
   "reason": "nuova auto"
  }
 ]
