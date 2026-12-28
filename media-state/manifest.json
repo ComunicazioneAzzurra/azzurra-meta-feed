@@ -5991,6 +5991,18 @@
 "style": "premium",
 "updated": "2026-12-24T02:59:55Z"
 },
+"2096229": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg",
+"video_4x5": "video_4x5.mp4",
+"video_9x16": "video_9x16.mp4"
+},
+"fp": "77867e95f847",
+"role": "capofila",
+"style": "premium",
+"updated": "2026-12-28T02:27:25Z"
+},
 "2096531": {
 "files": {
 "img_1x1": "img_1x1.jpg",
@@ -14264,6 +14276,16 @@
 "role": "gemella",
 "style": "promo",
 "updated": "2026-12-14T15:31:34Z"
+},
+"4033421": {
+"files": {
+"img_1x1": "img_1x1.jpg",
+"img_4x5": "img_4x5.jpg"
+},
+"fp": "84eb80a0ad6f",
+"role": "gemella",
+"style": "promo",
+"updated": "2026-12-28T02:27:30Z"
 },
 "4033423": {
 "files": {
