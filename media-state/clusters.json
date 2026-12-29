@@ -5231,12 +5231,6 @@
 "size": 1,
 "lead": "9022038"
 },
-"2123085": {
-"group": "k-392eae82b2",
-"role": "capofila",
-"size": 1,
-"lead": "2123085"
-},
 "9022018": {
 "group": "u-9022018",
 "role": "capofila",
@@ -7175,12 +7169,6 @@
 "size": 2,
 "lead": "4033089"
 },
-"4033093": {
-"group": "k-5ebe7b6fcb",
-"role": "capofila",
-"size": 1,
-"lead": "4033093"
-},
 "1315393": {
 "group": "u-1315393",
 "role": "capofila",
@@ -7784,91 +7772,85 @@
 "4033315": {
 "group": "k-396750d66d",
 "role": "capofila",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033316": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033319": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033320": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033333": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033263": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033264": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033406": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033409": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033411": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033421": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033642": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033643": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033807": {
 "group": "k-396750d66d",
 "role": "gemella",
-"size": 15,
-"lead": "4033315"
-},
-"4033809": {
-"group": "k-396750d66d",
-"role": "gemella",
-"size": 15,
+"size": 14,
 "lead": "4033315"
 },
 "4033330": {
@@ -8008,12 +7990,6 @@
 "role": "capofila",
 "size": 1,
 "lead": "2127134"
-},
-"5586500": {
-"group": "u-5586500",
-"role": "capofila",
-"size": 1,
-"lead": "5586500"
 },
 "9022986": {
 "group": "u-9022986",
@@ -9911,12 +9887,6 @@
 "size": 1,
 "lead": "2128116"
 },
-"2128202": {
-"group": "u-2128202",
-"role": "capofila",
-"size": 1,
-"lead": "2128202"
-},
 "5588836": {
 "group": "u-5588836",
 "role": "capofila",
@@ -10049,12 +10019,6 @@
 "size": 1,
 "lead": "2127593"
 },
-"2129113": {
-"group": "u-2129113",
-"role": "capofila",
-"size": 1,
-"lead": "2129113"
-},
 "5588580": {
 "group": "u-5588580",
 "role": "capofila",
@@ -10096,12 +10060,6 @@
 "role": "capofila",
 "size": 1,
 "lead": "9023530"
-},
-"2129370": {
-"group": "u-2129370",
-"role": "capofila",
-"size": 1,
-"lead": "2129370"
 },
 "5589026": {
 "group": "u-5589026",
