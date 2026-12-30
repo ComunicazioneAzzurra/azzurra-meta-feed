@@ -1,1 +1,52 @@
-[]
+[
+ {
+  "vehicle_id": "2110082",
+  "group": "k-4e0c4059c2",
+  "reason": "cambio capofila"
+ },
+ {
+  "vehicle_id": "2127469",
+  "group": "k-06766ac342",
+  "reason": "cambio capofila"
+ },
+ {
+  "vehicle_id": "4033893",
+  "group": "k-edbb69e52c",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "4033896",
+  "group": "k-85f0a4b51a",
+  "reason": "cambio capofila"
+ },
+ {
+  "vehicle_id": "1316229",
+  "group": "u-1316229",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "1318652",
+  "group": "u-1318652",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2127426",
+  "group": "u-2127426",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2128028",
+  "group": "u-2128028",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "2128695",
+  "group": "u-2128695",
+  "reason": "nuova auto"
+ },
+ {
+  "vehicle_id": "5587864",
+  "group": "u-5587864",
+  "reason": "nuova auto"
+ }
+]
