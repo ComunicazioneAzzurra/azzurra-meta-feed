@@ -1459,10 +1459,6 @@
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "2107384"
  },
- "https://azzurrastore.it/automobile/fiat-500x-1-6-e-torq-pop-4x2-110cv/": {
-  "checked": "2026-12-25T02:15:34.097320+00:00",
-  "stock": "5586864"
- },
  "https://azzurrastore.it/automobile/fiat-500x-1-6-e-torq-pop-star-4x2-110cv-my17/": {
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "1267735"
@@ -1979,10 +1975,6 @@
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "2109847"
  },
- "https://azzurrastore.it/automobile/fiat-panda-panda-0-9-t-air-t-cross-4x4-ss-85cv-5p-ti-14/": {
-  "checked": "2027-01-01T02:15:50.650879+00:00",
-  "stock": "2109138"
- },
  "https://azzurrastore.it/automobile/fiat-panda-panda-0-9-t-air-t-cross-4x4-ss-85cv-5p-ti-15/": {
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "2123251"
@@ -2474,10 +2466,6 @@
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-7/": {
   "checked": "2026-12-31T02:15:43.389124+00:00",
   "stock": "4033330"
- },
- "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-8/": {
-  "checked": "2026-12-31T02:15:43.389124+00:00",
-  "stock": "4033331"
  },
  "https://azzurrastore.it/automobile/fiat-pandina-cross-1-0-firefly-hybrid-ss-65cv-9/": {
   "checked": "2026-12-31T02:15:43.389124+00:00",
@@ -4251,6 +4239,10 @@
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "4033898"
  },
+ "https://azzurrastore.it/automobile/jeep-compass-1-2-turbo-48v-e-hybrid-summit-fwd-145cv-edct6-11/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "4033889"
+ },
  "https://azzurrastore.it/automobile/jeep-compass-1-2-turbo-48v-e-hybrid-summit-fwd-145cv-edct6-2/": {
   "checked": "2026-12-28T02:15:34.841555+00:00",
   "stock": "4033894"
@@ -5395,6 +5387,10 @@
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "2118827"
  },
+ "https://azzurrastore.it/automobile/lancia-ypsilon-1-0-firefly-hybrid-gold-plus-ss-70cv-5p-ti-4/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "2111232"
+ },
  "https://azzurrastore.it/automobile/lancia-ypsilon-1-0-firefly-hybrid-gold-plus-ss-70cv-5p-ti/": {
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "2108649"
@@ -5807,6 +5803,10 @@
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "5580080"
  },
+ "https://azzurrastore.it/automobile/opel-crossland-1-2-edition-ss-83cv/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "2129432"
+ },
  "https://azzurrastore.it/automobile/opel-crossland-1-2-gs-line-ss-83cv/": {
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "2124578"
@@ -6095,6 +6095,22 @@
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "5586463"
  },
+ "https://azzurrastore.it/automobile/renault-arkana-1-6-e-tech-full-hybrid-e-tech-engineered-fast-track-145cv-2/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "1322869"
+ },
+ "https://azzurrastore.it/automobile/renault-arkana-1-6-e-tech-full-hybrid-intens-145cv-2/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "1322870"
+ },
+ "https://azzurrastore.it/automobile/renault-arkana-1-6-e-tech-full-hybrid-r-s-line-145cv-2/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "1322871"
+ },
+ "https://azzurrastore.it/automobile/renault-arkana-1-6-e-tech-full-hybrid-techno-145cv-2/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "1322872"
+ },
  "https://azzurrastore.it/automobile/renault-austral-1-2-e-tech-full-hybrid-techno-200cv-auto-3/": {
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "2125475"
@@ -6103,9 +6119,21 @@
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "1319187"
  },
+ "https://azzurrastore.it/automobile/renault-austral-1-2-e-tech-full-hybrid-techno-200cv-auto-5/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "1322873"
+ },
  "https://azzurrastore.it/automobile/renault-austral-1-2-e-tech-full-hybrid-techno-200cv-auto/": {
   "checked": "2027-01-01T02:15:50.650879+00:00",
   "stock": "1314490"
+ },
+ "https://azzurrastore.it/automobile/renault-austral-1-2-e-tech-full-hybrid-techno-esprit-alpine-200cv-auto-3/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "1322874"
+ },
+ "https://azzurrastore.it/automobile/renault-austral-1-2-e-tech-full-hybrid-techno-esprit-alpine-200cv-auto-4/": {
+  "checked": "2027-01-02T02:15:31.649075+00:00",
+  "stock": "1322875"
  },
  "https://azzurrastore.it/automobile/renault-austral-1-2-full-hybrid-e-tech-techno-200cv-auto/": {
   "checked": "2027-01-01T02:15:50.650879+00:00",
